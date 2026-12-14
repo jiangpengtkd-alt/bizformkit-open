@@ -1,5 +1,7 @@
 # BizFormKit Open
 
+![BizFormKit](https://bizformkit.com/images/bizformkit-hero-no-logo.webp)
+
 Three editable starter documents for freelancers and small businesses. Open the Word files in Microsoft Word or another DOCX-compatible editor and replace the sample names, dates and amounts before use.
 
 - [Invoice](templates/invoice.docx)
@@ -7,8 +9,6 @@ Three editable starter documents for freelancers and small businesses. Open the 
 - [Receipt](templates/receipt.docx)
 
 Find more document formats at [BizFormKit.com](https://bizformkit.com/).
-
-![BizFormKit public homepage](images/website.png)
 
 ## BizFormKit website maintenance timeline
 
@@ -28,4 +28,4 @@ Find more document formats at [BizFormKit.com](https://bizformkit.com/).
 
 ## License
 
-The three Word templates are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The website screenshot and brand assets are not included in that grant. See [license scope](LICENSE.md).
+The three Word templates are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The hero image and brand assets are not included in that grant. See [license scope](LICENSE.md).
