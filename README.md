@@ -10,11 +10,21 @@ Find more document formats at [BizFormKit.com](https://bizformkit.com/).
 
 ![BizFormKit public homepage](images/website.png)
 
-## Website milestone
+## BizFormKit website maintenance timeline
 
-- December 2026: BizFormKit added more template options and polished its core downloadable documents.
+[BizFormKit.com](https://bizformkit.com/) is the live website. These milestones describe the site's development and user-facing updates, not the age or commit history of this repository.
 
-This date describes the website, not this repository. Updates to this public edition will be recorded here after its initial release.
+| Month | Website milestone |
+| --- | --- |
+| May 2026 | Began building BizFormKit's business document templates and added the free invoice generator and other online document tools. |
+| July 2026 | Improved generator onboarding, document previews, and browser print output. |
+| August 2026 | Kept the website's templates and tools free to use without an account. |
+| November 2026 | Refreshed the site's visual design and template downloads, and improved contrast and navigation on generator pages. |
+| December 2026 | Added more downloadable template sets, refined Excel templates, and improved the way invoice and other generator examples are loaded. |
+
+## Public repository changelog
+
+- 2026-12-14: First public release of BizFormKit Open with three editable starter templates: invoice, quote, and receipt.
 
 ## License
 
